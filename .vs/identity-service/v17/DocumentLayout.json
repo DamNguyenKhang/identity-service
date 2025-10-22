@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\demo\\asp.net-core\\identity-service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\exceptions\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:exceptions\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\exceptions\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:exceptions\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\identity-service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:identity-service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\exceptions\\validationexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:exceptions\\validationexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\validators\\userrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:validators\\userrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\services\\implements\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:services\\implements\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\request\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\request\\userrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\request\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\request\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\entities\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:entities\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\request\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\request\\authenticationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\response\\authenticationrepsonse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\response\\authenticationrepsonse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\repositories\\implements\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:repositories\\implements\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\migrations\\20251019083738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:migrations\\20251019083738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\services\\implements\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:services\\implements\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\services\\interfaces\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:services\\interfaces\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\dtos\\response\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:dtos\\response\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\repositories\\implements\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:repositories\\implements\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\identity-service.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:identity-service.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|e:\\demo\\asp.net-core\\identity-service\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C92ECA3-9E92-4546-BF77-2D262EE115E0}|identity-service.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 13,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Services\\Implements\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\AuthenticationService.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Services\\Implements\\AuthenticationService.cs",
+              "RelativeToolTip": "Services\\Implements\\AuthenticationService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFcAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:53:26.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Entities\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Entities\\AppDbContext.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Entities\\AppDbContext.cs",
+              "RelativeToolTip": "Entities\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:22:44.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:27:53.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRequestValidator.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Validators\\UserRequestValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\UserRequestValidator.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Validators\\UserRequestValidator.cs",
+              "RelativeToolTip": "Validators\\UserRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:31:28.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationExceptionHandler.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\ValidationExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Exceptions\\ValidationExceptionHandler.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\ValidationExceptionHandler.cs",
+              "RelativeToolTip": "Exceptions\\ValidationExceptionHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:18:48.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Exceptions\\GlobalExceptionHandler.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "Exceptions\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:48:44.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Response\\ApiResponse.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\ApiResponse.cs",
+              "RelativeToolTip": "DTOs\\Response\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:09:38.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "identity-service.csproj",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\identity-service.csproj",
+              "RelativeDocumentMoniker": "identity-service.csproj",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\identity-service.csproj",
+              "RelativeToolTip": "identity-service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T13:14:55.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppException.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\AppException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\AppException.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\AppException.cs",
+              "RelativeToolTip": "Exceptions\\AppException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:46:18.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorCode.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\ErrorCode.cs",
+              "RelativeDocumentMoniker": "Exceptions\\ErrorCode.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Exceptions\\ErrorCode.cs",
+              "RelativeToolTip": "Exceptions\\ErrorCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:10:15.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RefreshTokenRequest.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\RefreshTokenRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Request\\RefreshTokenRequest.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\RefreshTokenRequest.cs",
+              "RelativeToolTip": "DTOs\\Request\\RefreshTokenRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:55:27.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRequest.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\UserRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Request\\UserRequest.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\UserRequest.cs",
+              "RelativeToolTip": "DTOs\\Request\\UserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:50:08.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Implements\\Repository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\Repository.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Implements\\Repository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:36:23.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:34:08.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthenticationRequest.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\AuthenticationRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Request\\AuthenticationRequest.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Request\\AuthenticationRequest.cs",
+              "RelativeToolTip": "DTOs\\Request\\AuthenticationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:12:27.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:19:40.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthenticationRepsonse.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\AuthenticationRepsonse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Response\\AuthenticationRepsonse.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\AuthenticationRepsonse.cs",
+              "RelativeToolTip": "DTOs\\Response\\AuthenticationRepsonse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T11:32:38.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Entities\\Entity.cs",
+              "RelativeDocumentMoniker": "Entities\\Entity.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Entities\\Entity.cs",
+              "RelativeToolTip": "Entities\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:29:27.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251019083738_InitialCreate.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Migrations\\20251019083738_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251019083738_InitialCreate.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Migrations\\20251019083738_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251019083738_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:37:39.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Services\\Implements\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\UserService.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Services\\Implements\\UserService.cs",
+              "RelativeToolTip": "Services\\Implements\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:01:03.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:01:17.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Services\\Interfaces\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAuthenticationService.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Services\\Interfaces\\IAuthenticationService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:45:58.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:24:52.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:50:49.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:00:01.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\UserResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Response\\UserResponse.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\DTOs\\Response\\UserResponse.cs",
+              "RelativeToolTip": "DTOs\\Response\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:50:26.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserMapper.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Mapper\\UserMapper.cs",
+              "RelativeDocumentMoniker": "Mapper\\UserMapper.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Mapper\\UserMapper.cs",
+              "RelativeToolTip": "Mapper\\UserMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:24:47.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "identity-service.http",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\identity-service.http",
+              "RelativeDocumentMoniker": "identity-service.http",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\identity-service.http",
+              "RelativeToolTip": "identity-service.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-19T04:29:05.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Implements\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\UserRepository.cs",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\Repositories\\Implements\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:28:24.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T04:26:14.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\demo\\asp.net-core\\identity-service\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "E:\\demo\\asp.net-core\\identity-service\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T11:18:27.473Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
